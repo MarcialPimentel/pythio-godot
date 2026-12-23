@@ -93,7 +93,7 @@ game launching and playable. Before opening a PR:
   (smoke test + web build, downloadable under the PR's Checks → Artifacts).
 - When the owner asks for a whole phase at once, it goes in **one branch and one PR for the
   phase**, with one commit per roadmap issue, and the PR closes all of them.
-- The owner approves in chat by saying **"merge #N"**; Claude merges only the PR named.
+- Merge on Marz's "merge #N", or a Studio Head proxy merge that passes every check in `_runs/README.md` in the GameDev folder; merge only the PR named.
   Merging to `master` deploys to https://marz.gg/games/pythio/ automatically.
 - Start a new session by reading `docs/roadmap.md` → "Where we are", then
   `docs/game-design.md`. Keep "Where we are" current at the end of each batch of work.
