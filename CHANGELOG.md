@@ -4,6 +4,9 @@ _Current as of Build 119 (2026-10-29). Newest first. A build number is the run n
 "Web build & deploy" workflow that put it live; it shows in the game's bottom-right corner.
 Builds are grouped by batch of work, so some numbers in between are skipped._
 
+## Loading screen — 2026-12-29
+- The game now loads on the MARZ logo, with map lines that glow as it gets ready, instead of Godot's logo.
+
 ## Build 119 — 2026-10-29
 - The game fills any screen shape (Steam Deck, ultrawide): no more black bars. ([#106](https://github.com/MarcialPimentel/pythio-godot/pull/106))
 - No text smaller than 18 px; the bottom-right portrait is gone; pick and Next party screens no longer show an old title behind the new one. ([#106](https://github.com/MarcialPimentel/pythio-godot/pull/106))
