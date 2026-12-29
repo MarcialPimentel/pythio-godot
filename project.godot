@@ -14,6 +14,9 @@ config/name="Pythio"
 config/version="dev"
 run/main_scene="res://scenes/Game.tscn"
 config/features=PackedStringArray("4.3", "GL Compatibility")
+boot_splash/bg_color=Color(0.478431, 0.160784, 0.133333, 1)
+boot_splash/fullsize=true
+boot_splash/image="res://web/boot-splash.png"
 config/icon="res://icon.svg"
 
 [autoload]
